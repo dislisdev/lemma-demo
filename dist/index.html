@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Lemma · Επιλογή ρόλου</title>
+  <link rel="icon" href="/mark.svg">
+  <style>
+    
+    :root{font:15px -apple-system,BlinkMacSystemFont,Inter,sans-serif}
+    body{margin:0;background:#f7f8fa}
+    main{min-height:100vh;min-height:100svh;display:grid;place-content:center;justify-items:center;gap:26px}
+    nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+    .role{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:172px;height:52px;
+      border-radius:999px;background:#17191d;color:white;text-decoration:none;font-size:1.067rem;font-weight:500;
+      box-shadow:0 4px 10px -4px rgba(0,0,0,.2)}
+    .role:last-child{background:#073b5c}
+    .role:focus-visible{outline:3px solid #0b66e4;outline-offset:4px}
+    @media(hover:hover){.role:hover{background:#000}}
+    @media(prefers-reduced-motion:no-preference){
+      @view-transition{navigation:auto}
+      .role{transition:background .15s,transform .15s}
+      .role:active{transform:scale(.986)}
+    }
+    @media(max-width:420px){nav{flex-direction:column}.role{width:205px}}
+    @media(prefers-color-scheme:dark){body{background:#101114}main img{filter:invert(1)}
+      .role{background:#262930}.role:last-child{background:#0b496f}}
+  </style>
+</head>
+<body>
+  <main>
+    <img src="/mark.svg" width="56" height="56" alt="Lemma">
+    <nav aria-label="Επιλογή ρόλου">
+      <a class="role" href="Main.dc.html">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+          <path d="M1.5 9 12 4l10.5 5L12 14zM5 11v5q7 6 14 0v-5M22.5 9v7"/>
+        </svg>Φοιτητής
+      </a>
+      <a class="role" href="07-instructor.dc.html">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+          <rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v5m-4 0h8M7 12l3-3 3 2 4-4"/>
+        </svg>Καθηγητής
+      </a>
+    </nav>
+  </main>
+</body>
+</html>
