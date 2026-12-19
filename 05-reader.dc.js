@@ -10,14 +10,14 @@ class Component extends DCLogic {
     for (var n = first; n < first + 5; n++) {
       (function (k) {
         var cur = k === s.page;
-        thumbs.push({ image:'/examples/'+self.course.id+'/'+k+'.svg', n: String(k), label: 'Διαφάνεια ' + k, pressed: cur ? 'true' : 'false', weight: cur ? '600' : '400',
+        thumbs.push({ image:'./examples/'+self.course.id+'/'+k+'.svg', n: String(k), label: 'Διαφάνεια ' + k, pressed: cur ? 'true' : 'false', weight: cur ? '600' : '400',
           ring: cur ? '0 0 0 2px var(--h17191D, #17191D)' : '0 0 0 1px var(--hE1E4E9, #E1E4E9)', mid: k === 16 ? 'rgba(11, 102, 228, 0.45)' : 'var(--hEEF0F3, #EEF0F3)',
           on: function () { self.go(k); } });
       })(n);
     }
     return {
       page: String(s.page), thumbs, total:this.course.pages, courseName:this.course.id+' '+this.course.title,
-      image:'/examples/'+this.course.id+'/'+s.page+'.svg',pdf:'/examples/'+this.course.id+'/'+s.page+'.svg',
+      image:'./examples/'+this.course.id+'/'+s.page+'.svg',pdf:'./examples/'+this.course.id+'/'+s.page+'.svg',
       tutor:'02-ai-tutor.dc.html?lec='+this.course.id+'&p='+s.page,
       knownFlex: show(known, 'flex'), otherFlex: show(!known, 'flex'), resumeFlex: show(this.course.id==='1.1' && !known, 'flex'),
       popFlex: show(known && s.sel, 'flex'), selStr: s.sel ? 'true' : 'false',

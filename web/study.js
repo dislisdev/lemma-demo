@@ -115,7 +115,7 @@ function tutor(app) {
   app.decorate=v=>{
     const s=app.state;
     Object.assign(v,{lectureTitle,lectureId:id,reader:source,sourceTitle:'Διαφάνεια '+p+(demo?' · Γραμμή 2 του πίνακα':''),
-      demoFlex:display(demo),introFlex:display(!demo),photo:'/examples/'+id+'/'+p+'.svg',pdf:'/examples/'+id+'/'+p+'.svg',
+      demoFlex:display(demo),introFlex:display(!demo),photo:'./examples/'+id+'/'+p+'.svg',pdf:'./examples/'+id+'/'+p+'.svg',
       planFlex:display(id==='1.1'),pageTitle:'Διαφάνεια '+p+' / '+pages,
       startLabel:id==='1.1'?'Διδασκαλία από την αρχή':'Πρώτη διαφάνεια',
       explain:()=>app.requestReply('Εξήγησέ μου απλά την κεντρική ιδέα της διαφάνειας.'),
